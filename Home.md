@@ -6,4 +6,4 @@ SQL information needs to be changed in \inc\DB.php and the teamspeak 3 server in
 
 The teamspeak link can be changed in \index.php on line 121 just edit the url to yours and you are set. 
 
-This is live and running @ http://192.210.228.73/
+This is live and running @ http://myteamspeak.xyz/
